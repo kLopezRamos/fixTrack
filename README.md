@@ -4,9 +4,11 @@
 
 > Mobile application for managing repair orders, inventory control, repair tracking, and customer notifications in mobile device repair shops.
 <p align="center">
-  <img src="docs/images/screenshot1.png" width="30%" />
-  <img src="docs/images/screenshot2.png" width="30%" />
-  <img src="docs/images/screenshot3.png" width="30%" />
+    <img src="./assets/images/f2.jpg" width="20%" />
+
+  <img src="./assets/images/f6.jpg" width="20%" />
+  <img src="./assets/images/f4.jpg" width="20%" />
+  
 </p>
 
 ---
